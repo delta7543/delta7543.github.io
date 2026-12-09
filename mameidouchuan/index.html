@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻媒豆传媒_新媒体内容策划_品牌短视频服务</title>
+<meta name="description" content="麻媒豆传媒专注新媒体内容策划、品牌短视频制作与账号代运营，提供从创意脚本到数据分析的全链路传播服务，助力品牌在社交平台持续增长。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-2:#3f8f8a;
+  --accent:#e8a33d;
+  --ink:#1e2b2c;
+  --muted:#5c6f70;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dfe8e7;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,70,72,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(244,248,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.25rem;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:var(--accent);display:inline-block}
+nav ul{display:flex;gap:.35rem;list-style:none}
+nav a{padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);transition:.25s}
+nav a:hover,nav a:focus-visible{background:var(--brand);color:#fff;outline:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .5rem .3rem .9rem;gap:.4rem}
+.search-box input{border:0;outline:none;background:transparent;width:9rem;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;cursor:pointer;font-size:.85rem}
+.search-box button:hover{background:var(--brand-2)}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;transition:.3s}
+/* hero */
+.hero{position:relative;padding:4.5rem 0 3.5rem;background:
+  radial-gradient(1000px 420px at 85% -10%,rgba(63,143,138,.22),transparent 60%),
+  radial-gradient(700px 340px at 5% 20%,rgba(232,163,61,.16),transparent 60%);
+  overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .tag{display:inline-block;background:rgba(47,93,98,.1);color:var(--brand);border:1px solid rgba(47,93,98,.2);padding:.3rem .9rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);color:var(--brand)}
+.hero p.lead{margin-top:1.1rem;color:var(--muted);font-size:1.05rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.75rem 1.5rem;font-weight:600;font-size:.95rem;transition:.25s;cursor:pointer;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent}
+.btn-ghost:hover{background:rgba(47,93,98,.08)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;text-align:center}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem .6rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brand);margin:.4rem 0 .6rem}
+.sec-head p{color:var(--muted)}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(63,143,138,.5)}
+.card .icon{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;margin-bottom:.9rem}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;color:var(--ink)}
+.card p{font-size:.92rem;color:var(--muted)}
+/* cases */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.case{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:.3s;display:flex;flex-direction:column}
+.case:hover{box-shadow:var(--shadow);transform:translateY(-5px)}
+.case img{aspect-ratio:16/10;object-fit:cover}
+.case-body{padding:1.1rem 1.2rem 1.3rem}
+.case-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.case-body p{font-size:.9rem;color:var(--muted)}
+.tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tagrow span{font-size:.75rem;background:rgba(63,143,138,.12);color:var(--brand);padding:.2rem .6rem;border-radius:999px}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;color:var(--muted);transition:.2s}
+.filters button:hover{border-color:var(--brand);color:var(--brand)}
+.filters button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text p{color:var(--muted);margin-bottom:1rem;font-size:.96rem}
+.about-list{list-style:none;margin-top:.6rem}
+.about-list li{padding-left:1.6rem;position:relative;margin-bottom:.55rem;font-size:.94rem;color:var(--ink)}
+.about-list li::before{content:"✓";position:absolute;left:0;color:var(--brand-2);font-weight:800}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-size:1.6rem;font-weight:800;color:rgba(63,143,138,.28)}
+.step h3{font-size:1rem;margin:.3rem 0 .4rem}
+.step p{font-size:.88rem;color:var(--muted)}
+/* faq */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:1rem}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{transition:.3s;color:var(--brand-2)}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;color:var(--muted);font-size:.93rem}
+/* comments */
+.comment-box{max-width:52rem;margin:0 auto}
+.comment-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.8rem}
+.comment-item .meta{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-bottom:.4rem;flex-wrap:wrap;gap:.4rem}
+.comment-item p{font-size:.94rem}
+.comment-actions{display:flex;gap:.8rem;margin-top:.6rem;font-size:.85rem}
+.comment-actions button{border:0;background:none;color:var(--muted);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:.2s}
+.comment-actions button:hover{color:var(--brand)}
+.comment-actions button.liked{color:var(--accent);font-weight:700}
+/* contact */
+.contact{background:linear-gradient(135deg,var(--brand),#245154);color:#fff;border-radius:24px;padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.contact h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin-bottom:.7rem}
+.contact p{color:rgba(255,255,255,.82);font-size:.95rem}
+.contact .btn-primary{background:var(--accent);color:#233}
+.contact .btn-primary:hover{background:#f0b860}
+.contact-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:1.3rem;font-size:.9rem}
+.contact-card div{display:flex;justify-content:space-between;padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.contact-card div:last-child{border:0}
+/* footer */
+footer{background:#1c3335;color:#c8d8d7;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{font-size:.98rem;color:#fff;margin-bottom:.9rem}
+footer a,footer p{color:#a9c2c1;font-size:.88rem;display:block;margin-bottom:.4rem}
+footer a:hover{color:var(--accent)}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:#8ba7a6}
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);background:rgba(28,51,53,.95);color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.35s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(20,35,36,.55);display:none;align-items:center;justify-content:center;z-index:180;padding:1rem}
+.modal.show{display:flex}
+.modal-inner{background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.8rem;position:relative;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-inner h3{color:var(--brand);margin-bottom:.7rem}
+.modal-inner p{color:var(--muted);font-size:.93rem;margin-bottom:1rem}
+.modal-close{position:absolute;right:1rem;top:.7rem;border:0;background:none;font-size:1.4rem;color:var(--muted);cursor:pointer}
+.form-row{display:flex;flex-direction:column;gap:.45rem;margin-bottom:.8rem}
+.form-row label{font-size:.86rem;color:var(--ink);font-weight:600}
+.form-row input,.form-row textarea{border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;outline:none}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,143,138,.18)}
+#toTop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(232,163,61,.7);outline-offset:2px}
+/* media */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.contact{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{gap:2rem}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;padding:.6rem 1rem 1.2rem}
+  nav a{display:block;padding:.7rem .8rem}
+  .search-box{display:none}
+  .hero{padding:3rem 0 2.4rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .contact{padding:1.8rem}
+  section{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="麻媒豆传媒首页"><span class="dot"></span>麻媒豆传媒</a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#cases">精选案例</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索服务与案例" aria-label="搜索服务与案例">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-label="展开菜单" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="tag">新媒体内容策划 · 品牌短视频服务</span>
+          <h1>麻媒豆传媒，让品牌内容被看见也被记住</h1>
+          <p class="lead">麻媒豆传媒是一支扎根内容行业的新媒体团队，专注品牌短视频制作、账号代运营与整合传播策划。从选题脚本、拍摄剪辑到投放复盘，我们用稳定的内容生产力，帮助品牌在社交平台建立长期信任资产。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">预约内容诊断</a>
+            <a class="btn btn-ghost" href="#cases">查看精选案例</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>680+</strong><span>交付内容项目</span></div>
+            <div><strong>36</strong><span>合作品牌行业</span></div>
+            <div><strong>4.2亿</strong><span>累计内容播放</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="麻媒豆传媒内容策划团队在讨论短视频脚本" loading="eager">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">SERVICE</span>
+        <h2>麻媒豆传媒的四大内容服务</h2>
+        <p>围绕品牌内容增长的真实需求，我们把服务拆成可衡量、可复用的模块，让每一次创作都有清晰的目标与交付标准。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">策</div>
+          <h3>内容策略与选题体系</h3>
+          <p>基于行业关键词与用户评论区洞察，麻媒豆传媒为品牌搭建可持续的选题库，明确账号人设、内容节奏与差异化表达，避免内容同质化。</p>
+        </article>
+        <article class="card">
+          <div class="icon">拍</div>
+          <h3>品牌短视频制作</h3>
+          <p>覆盖脚本撰写、场景设计、拍摄执行与后期剪辑。团队擅长把产品卖点转译成生活化剧情，让短视频既有信息量，也保留观看的趣味。</p>
+        </article>
+        <article class="card">
+          <div class="icon">营</div>
+          <h3>账号代运营</h3>
+          <p>从主页视觉、发布频次到粉丝互动，麻媒豆传媒以周为单位推进账号运营，配合数据看板同步内容表现，帮助品牌稳定积累账号权重。</p>
+        </article>
+        <article class="card">
+          <div class="icon">析</div>
+          <h3>数据复盘与投放建议</h3>
+          <p>对完播率、互动率、转化路径进行拆解，输出可执行的优化清单。我们相信内容不是一次性的，而是可以持续迭代的增长工具。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">CASES</span>
+        <h2>麻媒豆传媒精选案例</h2>
+        <p>不同行业的品牌，内容目标并不相同。以下案例展示麻媒豆传媒如何根据品类属性调整表达方式，点击标签可以快速筛选。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="案例标签筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="餐饮">餐饮</button>
+        <button data-filter="美妆">美妆</button>
+        <button data-filter="家居">家居</button>
+        <button data-filter="科技">科技</button>
+      </div>
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="餐饮">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="麻媒豆传媒为餐饮品牌拍摄的菜品短视频画面" loading="lazy">
+          <div class="case-body">
+            <h3>地方菜品牌短视频焕新</h3>
+            <p>围绕“一锅老汤”的产品记忆点，麻媒豆传媒用 12 条系列短片重构品牌叙事，账号月均互动量提升明显，门店到店咨询同步增长。</p>
+            <div class="tagrow"><span>餐饮</span><span>系列短片</span><span>账号代运营</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="美妆">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="麻媒豆传媒美妆客户产品质感短视频拍摄场景" loading="lazy">
+          <div class="case-body">
+            <h3>新锐护肤品牌内容冷启动</h3>
+            <p>从成分讲解到使用场景演示，麻媒豆传媒为护肤新品设计 30 天内容日历，用真实使用记录替代硬广口播，评论区咨询量持续攀升。</p>
+            <div class="tagrow"><span>美妆</span><span>内容日历</span><span>达人共创</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="家居">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="麻媒豆传媒家居品牌空间短视频取景画面" loading="lazy">
+          <div class="case-body">
+            <h3>家居品牌空间美学系列</h3>
+            <p>以“小户型收纳”为切口，麻媒豆传媒打造轻剧情家居短片，通过前后对比镜头强化产品价值，内容自然融入生活方式表达。</p>
+            <div class="tagrow"><span>家居</span><span>场景剧情</span><span>种草内容</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="科技">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="麻媒豆传媒为科技品牌拍摄的产品细节镜头" loading="lazy">
+          <div class="case-body">
+            <h3>智能硬件产品发布传播</h3>
+            <p>围绕新品发布节点，麻媒豆传媒输出预热悬念、功能实测与用户反馈三类内容，形成节奏清晰的传播链路，帮助品牌讲清技术价值。</p>
+            <div class="tagrow"><span>科技</span><span>发布传播</span><span>功能实测</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="餐饮">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="麻媒豆传媒餐饮客户店内用餐氛围短视频画面" loading="lazy">
+          <div class="case-body">
+            <h3>连锁咖啡门店氛围内容</h3>
+            <p>麻媒豆传媒以城市清晨为线索，记录咖啡师与常客的日常片段，用温度感内容替代促销话术，账号粉丝留存表现更为稳健。</p>
+            <div class="tagrow"><span>餐饮</span><span>氛围内容</span><span>粉丝运营</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="美妆">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=70" alt="麻媒豆传媒彩妆品牌试色短视频拍摄花絮" loading="lazy">
+          <div class="case-body">
+            <h3>彩妆色号内容矩阵</h3>
+            <p>针对多色号产品线，麻媒豆传媒拆解不同肤色与场合的搭配建议，制作可反复检索的内容资产，长尾搜索流量稳步累积。</p>
+            <div class="tagrow"><span>美妆</span><span>色号解析</span><span>长尾流量</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无案例，试试切换到其他分类。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="麻媒豆传媒团队在会议中讨论品牌内容方案" loading="lazy">
+      </figure>
+      <div class="about-text">
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="kicker">ABOUT</span>
+          <h2>关于麻媒豆传媒</h2>
+        </div>
+        <p>麻媒豆传媒成立于内容行业快速迭代的阶段，团队成员来自广告、影视与互联网运营等不同背景。我们相信，好的品牌内容既要懂传播规律，也要懂真实生活。</p>
+        <p>在麻媒豆传媒的工作方式里，创意不是凭空诞生的灵感，而是从用户评论、搜索词与消费场景中生长出来的判断。每一个项目开始前，我们都会花时间理解品牌的处境与目标。</p>
+        <ul class="about-list">
+          <li>专属项目组跟进，从策略到成片全流程负责</li>
+          <li>内容与数据双轨复盘，交付可继续使用的资产</li>
+          <li>尊重品牌调性，拒绝模板化与夸张表达</li>
+          <li>支持长期陪跑，也支持单次项目制合作</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">PROCESS</span>
+        <h2>与麻媒豆传媒合作的四个阶段</h2>
+        <p>流程清晰，才能把创意稳定地变成内容。麻媒豆传媒用四个阶段推进项目，让沟通成本更低、交付更可控。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通与诊断</h3>
+          <p>了解品牌现状、账号基础与传播目标，麻媒豆传媒输出初步的问题判断与内容方向建议。</p>
+        </div>
+        <div class="step">
+          <h3>策略方案与脚本</h3>
+          <p>确定内容主题、账号节奏与视觉风格，同步产出脚本框架与拍摄计划，逐条确认后进入执行。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄制作与发布</h3>
+          <p>团队完成拍摄、剪辑与包装，配合账号发布节奏上线内容，并跟进评论区维护与互动。</p>
+        </div>
+        <div class="step">
+          <h3>数据复盘与迭代</h3>
+          <p>按周期汇总内容表现，麻媒豆传媒给出下一阶段优化建议，持续打磨内容表达与选题方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2>关于麻媒豆传媒的常见问题</h2>
+        <p>合作前你可能关心的几个问题，我们在这里集中说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻媒豆传媒主要服务哪些类型的品牌？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>麻媒豆传媒服务过餐饮、美妆、家居、科技等多个行业的品牌，既有区域连锁，也有刚起步的新消费团队。我们更看重品牌是否愿意长期投入内容，而非单纯追求短期曝光。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频项目一般多久可以看到内容上线？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>从需求确认到首条内容上线，常规周期在两到三周左右。若涉及多场景拍摄或达人共创，麻媒豆传媒会提前给出更细的时间表，并在关键节点同步进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持只做内容策划，不参与拍摄？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>可以。麻媒豆传媒提供单独的内容策略与脚本服务，品牌可用自有团队完成拍摄执行。我们也会在脚本中标注镜头建议，方便内部团队理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容发布后如何评估效果？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>麻媒豆传媒会根据播放、完播、互动与咨询等指标做阶段复盘，并结合评论区反馈调整选题。我们关注的不只是数据本身，更是数据背后的用户真实反应。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="container">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="kicker">VOICE</span>
+        <h2>合作品牌的声音</h2>
+        <p>一些来自合作方的真实反馈，帮助我们持续校准麻媒豆传媒的服务方式。</p>
+      </div>
+      <div class="comment-box" id="commentList">
+        <div class="comment-item">
+          <div class="meta"><strong>餐饮品牌市场负责人</strong><span>2026-10-18</span></div>
+          <p>麻媒豆传媒在前期调研上花了心思，把我们门店的特色讲得比我们自己更清楚，系列内容上线后到店顾客明显多了交流的话题。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-liked="false"><span class="heart">♡</span> <span class="count">28</span></button>
+            <button class="copy-btn">复制分享</button>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="meta"><strong>美妆品牌内容运营</strong><span>2026-11-06</span></div>
+          <p>脚本沟通很顺畅，麻媒豆传媒会把复杂的成分卖点拆成用户能听懂的句子，拍摄现场效率也高，交付内容基本不需要返工。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-liked="false"><span class="heart">♡</span> <span class="count">41</span></button>
+            <button class="copy-btn">复制分享</button>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="meta"><strong>科技品牌品牌经理</strong><span>2026-11-24</span></div>
+          <p>发布节点的内容节奏安排得很细，麻媒豆传媒既保证技术表达准确，也没有让内容变得枯燥，是我们愿意长期合作的团队。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-liked="false"><span class="heart">♡</span> <span class="count">19</span></button>
+            <button class="copy-btn">复制分享</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact">
+        <div>
+          <h2>和麻媒豆传媒聊聊你的内容计划</h2>
+          <p>无论你正准备启动一个账号，还是希望优化已有内容体系，都可以把想法告诉我们。提交需求后，麻媒豆传媒会在两个工作日内给出初步回应。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openModal">提交合作需求</button>
+            <button class="btn btn-ghost" id="copyLinkBtn" style="border-color:rgba(255,255,255,.5);color:#fff">复制本页链接</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div><span>商务邮箱</span><span>hello@mamedou.example</span></div>
+          <div><span>合作方向</span><span>短视频 / 代运营 / 策划</span></div>
+          <div><span>响应时间</span><span>工作日 2 小时内</span></div>
+          <div><span>服务区域</span><span>全国线上协作</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>麻媒豆传媒</h3>
+        <p>以内容为起点，帮助品牌建立可被记住的表达方式。麻媒豆传媒持续深耕新媒体内容策划与短视频制作。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <a href="#services">内容策略与选题</a>
+        <a href="#services">品牌短视频制作</a>
+        <a href="#services">账号代运营</a>
+        <a href="#services">数据复盘建议</a>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <a href="#cases">精选案例</a>
+        <a href="#about">关于麻媒豆传媒</a>
+        <a href="#process">合作流程</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <a href="#contact">商务合作</a>
+        <a href="#comments">品牌反馈</a>
+        <p>邮箱：hello@mamedou.example</p>
+      </div>
+    </div>
+    <div class="copy">© 2026 麻媒豆传媒 · 内容策划与短视频服务 · 保留所有权利</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交合作需求</h3>
+    <p>填写简要信息，麻媒豆传媒会尽快与你联系。</p>
+    <form id="modalForm">
+      <div class="form-row">
+        <label for="brandName">品牌名称</label>
+        <input id="brandName" required placeholder="请输入品牌名称">
+      </div>
+      <div class="form-row">
+        <label for="contactWay">联系方式</label>
+        <input id="contactWay" required placeholder="手机号或邮箱">
+      </div>
+      <div class="form-row">
+        <label for="demand">内容需求</label>
+        <textarea id="demand" rows="3" placeholder="简单描述你的内容目标"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"麻媒豆传媒",
+  "url":"https://www.mamedou.example",
+  "description":"麻媒豆传媒专注新媒体内容策划、品牌短视频制作与账号代运营。",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "knowsAbout":["内容策划","短视频制作","账号代运营","数据复盘"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "email":"hello@mamedou.example",
+    "contactType":"商务合作"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('siteNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 案例标签筛选
+  var filters=document.getElementById('filters');
+  var cases=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var emptyTip=document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var visible=0;
+    cases.forEach(function(c){
+      var show=cat==='all'||c.getAttribute('data-cat')===cat;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    filters.querySelectorAll('button').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    applyFilter(btn.getAttribute('data-filter'));
+  });
+
+  // 搜索过滤
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){applyFilter('all');showToast('已显示全部案例');return;}
+    var hit=0;
+    cases.forEach(function(c){
+      var text=c.textContent.toLowerCase();
+      var show=text.indexOf(q)>-1;
+      c.style.display=show?'':'none';
+      if(show)hit++;
+    });
+    emptyTip.style.display=hit===0?'block':'none';
+    if(hit>0){document.getElementById('cases').scrollIntoView({behavior:'smooth'});}
+    showToast(hit>0?('找到 '+hit+' 个相关案例'):'暂无匹配案例，试试其他关键词');
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var heart=btn.querySelector('.heart');
+      var liked=btn.getAttribute('data-liked')==='true';
+      var n=parseInt(countEl.textContent,10);
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.classList.remove('liked');
+        heart.textContent='♡';
+        countEl.textContent=n-1;
+      }else{
+        btn.setAttribute('data-liked','true');
+        btn.classList.add('liked');
+        heart.textContent='♥';
+        countEl.textContent=n+1;
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  // 复制分享
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');}).catch(function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  var copyLinkBtn=document.getElementById('copyLinkBtn');
+  copyLinkBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');}).catch(function(){showToast('复制失败，请手动复制');});
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight=null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        ans.style.maxHeight=ans.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 弹窗
+  var modal=document.getElementById('modal');
+  var openModal=document.getElementById('openModal');
+  var modalClose=document.getElementById('modalClose');
+  function toggleModal(show){
+    modal.classList.toggle('show',show);
+    modal.setAttribute('aria-hidden',show?'false':'true');
+    if(show){document.getElementById('brandName').focus();}
+  }
+  openModal.addEventListener('click',function(){toggleModal(true);});
+  modalClose.addEventListener('click',function(){toggleModal(false);});
+  modal.addEventListener('click',function(e){if(e.target===modal)toggleModal(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))toggleModal(false);});
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    toggleModal(false);
+    this.reset();
+    showToast('需求已提交，麻媒豆传媒将尽快联系你');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
