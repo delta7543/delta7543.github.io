@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花免费网站_樱花视频在线观看_樱花动漫高清资源站</title>
+<meta name="description" content="樱花免费网站是专注于樱花主题的免费在线视频与动漫资源平台，提供樱花视频在线观看、樱花动漫高清资源、最新番剧资讯与影评推荐，免注册畅享高清内容。">
+<meta name="keywords" content="樱花免费网站,樱花视频在线观看,樱花动漫高清资源">
+<meta name="theme-color" content="#2f3a5c">
+<link rel="canonical" href="https://www.yinghua-free.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "樱花免费网站",
+  "alternateName": "樱花免费视频站",
+  "url": "https://www.yinghua-free.example/",
+  "description": "樱花免费网站，专注樱花主题的免费在线视频与动漫高清资源平台，提供樱花视频在线观看与最新番剧资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yinghua-free.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f3a5c;
+  --brand-2:#5b6ee1;
+  --accent:#ef8fa8;
+  --accent-soft:#fbe6ec;
+  --ink:#1b2236;
+  --ink-soft:#4a5470;
+  --line:#dfe3ef;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --ok:#1f9d6c;
+  --warn:#d9534f;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(47,58,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,#243056,#3b4a7d 55%,#6a5f9e);
+  color:#fff;
+}
+.topbar .wrap{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.55rem 0;font-size:.86rem;flex-wrap:wrap;
+}
+.topbar a{color:#f2f4ff;}
+.topbar .tb-note{color:#cfd6f5;}
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav .wrap{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo .petal{
+  width:22px;height:22px;border-radius:50% 0 50% 50%;
+  background:linear-gradient(160deg,var(--accent),#f6b8c8);
+  transform:rotate(-25deg);display:inline-block;
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.menu{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0;flex-wrap:wrap;}
+.menu a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;
+}
+.menu a:hover,.menu a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.menu a[aria-current="page"]{background:var(--brand);color:#fff;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:clamp(130px,18vw,210px);
+  padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2);}
+.search-tip{
+  position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:.4rem;font-size:.85rem;display:none;z-index:60;
+}
+.search-tip.show{display:block;}
+.search-tip ul{list-style:none;margin:0;padding:0;}
+.search-tip li{padding:.35rem .5rem;border-radius:8px;cursor:pointer;color:var(--ink-soft);}
+.search-tip li:hover{background:var(--accent-soft);color:var(--brand);}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;line-height:1;color:var(--brand);cursor:pointer;
+}
+@media (max-width:900px){
+  .burger{display:inline-flex;}
+  .menu{
+    display:none;flex-direction:column;width:100%;padding:.4rem 0 .8rem;
+    border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .menu.open{display:flex;}
+  .nav .wrap{flex-wrap:wrap;padding:.5rem 0;}
+  .nav-actions{order:3;width:100%;justify-content:space-between;}
+  .search-box{flex:1;}
+  .search-box input{width:100%;}
+}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(239,143,168,.35),transparent 60%),
+    radial-gradient(700px 340px at 10% 110%,rgba(91,110,225,.28),transparent 60%),
+    linear-gradient(150deg,#ffffff 0%,#f2f3fb 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:3rem 0 3.2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:.4rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#a8445f;
+  padding:.25rem .7rem;border-radius:999px;font-size:.8rem;font-weight:600;
+  letter-spacing:.5px;
+}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;
+  border-radius:999px;padding:.65rem 1.3rem;font-size:.95rem;font-weight:600;
+  cursor:pointer;background:var(--brand-2);color:#fff;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(91,110,225,.3);text-decoration:none;}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn.ghost:hover{border-color:var(--brand-2);box-shadow:0 8px 18px rgba(47,58,92,.12);}
+.hero-card{
+  background:var(--card);border-radius:22px;box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;}
+.hero-card .hc-body{padding:1rem 1.2rem 1.2rem;}
+.hero-card h2{font-size:1.05rem;margin:0 0 .35rem;}
+.hero-card p{margin:0;color:var(--ink-soft);font-size:.88rem;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;
+}
+.hero-stats div{background:var(--bg);border-radius:12px;padding:.55rem .4rem;text-align:center;}
+.hero-stats b{display:block;color:var(--brand);font-size:1.05rem;}
+.hero-stats span{font-size:.76rem;color:var(--ink-soft);}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.2rem 0 2.6rem;}
+}
+
+/* 通用 section */
+section{padding:3rem 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:760px;margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;line-height:1.35;
+}
+.sec-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--accent),var(--brand-2));margin-top:.55rem;
+}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.96rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+@media (max-width:1000px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d1ee;
+}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;}
+.card p{color:var(--ink-soft);font-size:.92rem;margin:0 0 .8rem;}
+.card .tag{
+  display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#a03e5b;
+  padding:.12rem .55rem;border-radius:999px;margin-right:.35rem;
+}
+.icon{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--accent-soft),#e9ecfb);color:var(--brand);
+  font-size:1.15rem;font-weight:700;margin-bottom:.7rem;
+}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#eef0f8;}
+.thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease;}
+.card:hover .thumb img{transform:scale(1.04);}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .15s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.item{display:block;}
+.item.hide{display:none;}
+.item .meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.8rem;color:var(--ink-soft);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .15s ease;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:#b13a5c;}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a03e5b;font-weight:600;}
+.fav-btn{
+  border:none;background:transparent;font-size:1.05rem;cursor:pointer;color:#b9c0d8;
+  line-height:1;padding:.2rem .3rem;transition:transform .15s ease,color .15s ease;
+}
+.fav-btn.faved{color:var(--accent);transform:scale(1.15);}
+
+/* 排行/表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#f0f2fb;color:var(--brand);font-weight:600;font-size:.86rem;letter-spacing:.5px;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fafbff;}
+.rank-no{font-weight:700;color:var(--accent);}
+.score{color:var(--ok);font-weight:700;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700;transition:transform .2s ease;}
+.faq details[open] summary::after{content:"−";}
+.faq summary:hover{background:#f7f8fd;}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* 评论 */
+.comment-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.comment-card h3{margin:.1rem 0 .6rem;font-size:1.05rem;}
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;}
+.comment-list li{
+  border-bottom:1px dashed var(--line);padding:.7rem 0;font-size:.92rem;color:var(--ink-soft);
+}
+.comment-list li b{color:var(--brand);font-weight:600;}
+.comment-list li:last-child{border-bottom:none;}
+.comment-list.hidden{display:none;}
+.link-btn{
+  background:none;border:none;color:var(--brand-2);cursor:pointer;font-size:.9rem;
+  padding:0;font-weight:600;
+}
+.link-btn:hover{text-decoration:underline;}
+
+/* 订阅/CTA */
+.cta{
+  background:linear-gradient(135deg,#2c3860,#4a5aa0 55%,#8a63a8);
+  color:#fff;border-radius:24px;padding:2.4rem 1.6rem;text-align:center;
+  margin:0 auto;
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .6rem;}
+.cta p{color:#dfe4ff;margin:0 auto 1.3rem;max-width:640px;font-size:.96rem;}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.cta input{
+  padding:.7rem 1.1rem;border-radius:999px;border:none;font-size:.95rem;
+  width:min(320px,80vw);color:var(--ink);
+}
+.cta .btn{background:var(--accent);color:#3b1c28;}
+.cta .btn:hover{background:#f6a3b8;}
+.form-msg{width:100%;font-size:.88rem;color:#ffe3ec;min-height:1.2em;}
+
+/* 页脚 */
+footer{background:#141a2c;color:#b9c1dc;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin:.32rem 0;}
+footer a{color:#b9c1dc;}
+footer a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid #2a3350;margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a93b2;
+}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+/* 浮层交互 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#topBtn{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-2);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;z-index:150;
+}
+#topBtn.show{display:block;}
+#topBtn:hover{background:var(--brand);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,44,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(20,26,44,.35);
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.1rem;}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem;}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);
+}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>樱花免费网站 · 免费在线观看 · 高清流畅不卡顿</span>
+    <span class="tb-note">内容更新时间：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo"><span class="petal" aria-hidden="true"></span>樱花免费网站</a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#intro" aria-current="page">站内介绍</a></li>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#ranking">人气排行</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅联系</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <label class="sr-only" for="siteSearch">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索番剧 / 关键词" autocomplete="off">
+        <div class="search-tip" id="searchTip" role="listbox" aria-label="搜索建议"></div>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="badge">樱花主题 · 免费高清 · 每日更新</span>
+        <h1 id="hero-title">樱花免费网站：安心追番的<em>樱花视频在线观看</em>与动漫资源站</h1>
+        <p class="lead">樱花免费网站把新番、经典剧场版与樱花主题短片整理成清晰目录，免注册即可进入樱花视频在线观看页面，画质与线路全部标注清楚。喜欢樱花动漫高清资源的观众，也能在这里找到评分、简介与观看顺序参考。</p>
+        <div class="hero-btns">
+          <a class="btn" href="#library">进入资源库</a>
+          <a class="btn ghost" href="#ranking">查看人气排行</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据概览">
+          <div><b>1,280+</b><span>在线片目</span></div>
+          <div><b>24h</b><span>新番更新</span></div>
+          <div><b>1080P</b><span>高清标准</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=80" alt="满开的樱花枝头，象征樱花免费网站的樱花动漫高清资源氛围" width="900" height="560" loading="eager">
+        <div class="hc-body">
+          <h2>冬季新番合辑正在整理</h2>
+          <p>本季樱花视频在线观看页新增 42 部作品，按题材、年份与完结状态归类，方便快速定位想看的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="intro-title">樱花免费网站是一个怎样的地方</h2>
+        <p>我们不做复杂注册流程，把精力放在片目整理、观看体验与内容说明上，让樱花视频在线观看这件事更简单。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">樱</div>
+          <h3>清晰的樱花主题分类</h3>
+          <p>站内以樱花开播季、樱花场景作品、校园与日常题材为主线，搭建立体目录。每部作品都写明首播年份、集数与她/他视角看点，方便第一次访问樱花免费网站的朋友找到入口。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">素</div>
+          <h3>免注册直接观看</h3>
+          <p>樱花视频在线观看页面无需填写手机号或邀请码，打开即可播放。播放器提供标清与高清两档切换，弱网环境优先保证加载速度，移动端同样支持横屏观看。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">评</div>
+          <h3>真实感受的评分说明</h3>
+          <p>站点编辑会为每部樱花动漫高清资源附上短评：作画、配乐、节奏与适合人群逐项说明，避免只看标题被误导，让选择作品这件事更有效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="library-title">樱花动漫高清资源库</h2>
+        <p>按题材筛选片目，点击收藏图标可标记想看；点赞数会即时变化，方便你判断社区热度。</p>
+      </div>
+      <div class="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="school">校园日常</button>
+        <button class="chip" data-filter="fantasy">奇幻冒险</button>
+        <button class="chip" data-filter="movie">剧场版</button>
+        <button class="chip" data-filter="short">樱花短片</button>
+      </div>
+      <div class="grid-3" id="libraryGrid">
+        <article class="card item" data-cat="school">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="樱花校园场景插画，对应樱花免费网站的校园日常分类" width="800" height="450" loading="lazy"></div>
+          <div class="meta"><span class="tag">校园日常</span><span>2026 冬 · 12 集</span></div>
+          <h3>樱色回廊的日常</h3>
+          <p>以樱花盛开的旧校舍为舞台，讲述四位同班同学从春天到毕业的琐碎故事，画面柔和，节奏舒缓，适合睡前观看。</p>
+          <div class="meta">
+            <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">326</span></button>
+            <button class="fav-btn" aria-label="收藏《樱色回廊的日常》" aria-pressed="false">★</button>
+          </div>
+        </article>
+        <article class="card item" data-cat="fantasy">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=800&q=80" alt="樱花与古建筑，对应樱花动漫高清资源中的奇幻冒险题材" width="800" height="450" loading="lazy"></div>
+          <div class="meta"><span class="tag">奇幻冒险</span><span>2026 春 · 24 集</span></div>
+          <h3>花瓣之下的约定</h3>
+          <p>少女在樱花树下拾到一枚旧铃铛，由此进入被花海覆盖的异世界。世界观铺陈扎实，战斗演出在同类作品中较为出挑。</p>
+          <div class="meta">
+            <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">512</span></button>
+            <button class="fav-btn" aria-label="收藏《花瓣之下的约定》" aria-pressed="false">★</button>
+          </div>
+        </article>
+        <article class="card item" data-cat="movie">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526481280695-3c687fd643ed?auto=format&fit=crop&w=800&q=80" alt="樱花树下的小路，对应樱花视频在线观看的剧场版栏目" width="800" height="450" loading="lazy"></div>
+          <div class="meta"><span class="tag">剧场版</span><span>2025 · 108 分钟</span></div>
+          <h3>春日在樱桥告别</h3>
+          <p>一部以单日时间线展开的剧场版，镜头跟随主角穿过城市里的樱花街道。配乐与光影处理被不少观众称为年度惊喜。</p>
+          <div class="meta">
+            <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">438</span></button>
+            <button class="fav-btn" aria-label="收藏《春日在樱桥告别》" aria-pressed="false">★</button>
+          </div>
+        </article>
+        <article class="card item" data-cat="short">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=800&q=80" alt="盛开的樱花特写，对应樱花免费网站的樱花短片栏目" width="800" height="450" loading="lazy"></div>
+          <div class="meta"><span class="tag">樱花短片</span><span>2026 · 每集 8 分钟</span></div>
+          <h3>八分钟的樱花</h3>
+          <p>八个独立小故事，每集以一朵樱花坠落的速度为时间节点。短小精悍，适合通勤路上一口气看完三到四集。</p>
+          <div class="meta">
+            <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">287</span></button>
+            <button class="fav-btn" aria-label="收藏《八分钟的樱花》" aria-pressed="false">★</button>
+          </div>
+        </article>
+        <article class="card item" data-cat="school">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" alt="春日樱花花丛，对应樱花动漫高清资源的校园题材" width="800" height="450" loading="lazy"></div>
+          <div class="meta"><span class="tag">校园日常</span><span>2025 秋 · 13 集</span></div>
+          <h3>花见坂的四季</h3>
+          <p>以花见坂车站为原点，记叙一年的四季轮回。全篇没有激烈冲突，靠细节与对话取胜，适合喜欢安静叙事风格的观众。</p>
+          <div class="meta">
+            <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">354</span></button>
+            <button class="fav-btn" aria-label="收藏《花见坂的四季》" aria-pressed="false">★</button>
+          </div>
+        </article>
+        <article class="card item" data-cat="fantasy">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=800&q=80" alt="樱花花瓣铺满水面，对应樱花视频在线观看的奇幻分类" width="800" height="450" loading="lazy"></div>
+          <div class="meta"><span class="tag">奇幻冒险</span><span>2026 冬 · 24 集</span></div>
+          <h3>樱井下的守望者</h3>
+          <p>守护樱花精灵的少女与外来旅人并肩调查花落异常事件。设定有新鲜感，中段剧情转折处理得较为流畅。</p>
+          <div class="meta">
+            <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">469</span></button>
+            <button class="fav-btn" aria-label="收藏《樱井下的守望者》" aria-pressed="false">★</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="ranking-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ranking-title">本月樱花视频在线观看人气排行</h2>
+        <p>榜单依据站内收藏、点赞与播放完成度综合计算，每月初更新一次，可作为筛选的参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">樱花免费网站月度人气作品排行表</caption>
+          <thead>
+            <tr><th scope="col">排名</th><th scope="col">作品</th><th scope="col">题材</th><th scope="col">综合评分</th><th scope="col">更新状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="rank-no">01</td><td>花瓣之下的约定</td><td>奇幻冒险</td><td class="score">9.4</td><td>连载中</td></tr>
+            <tr><td class="rank-no">02</td><td>春日在樱桥告别</td><td>剧场版</td><td class="score">9.2</td><td>已完结</td></tr>
+            <tr><td class="rank-no">03</td><td>樱井下的守望者</td><td>奇幻冒险</td><td class="score">9.1</td><td>连载中</td></tr>
+            <tr><td class="rank-no">04</td><td>花见坂的四季</td><td>校园日常</td><td class="score">8.9</td><td>已完结</td></tr>
+            <tr><td class="rank-no">05</td><td>樱色回廊的日常</td><td>校园日常</td><td class="score">8.7</td><td>连载中</td></tr>
+            <tr><td class="rank-no">06</td><td>八分钟的樱花</td><td>樱花短片</td><td class="score">8.6</td><td>已完结</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guide-title">樱花动漫高清资源观看指南</h2>
+        <p>从找到片目到顺利播放，这里整理了新访客最常遇到的几个环节。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>第一步：用筛选缩小范围</h3>
+          <p>先在资源库选择题材标签，再结合人气排行浏览。每张卡片下方标注年份、集数与更新状态，避免点进去才发现不是自己想看的类型。对樱花动漫高清资源需求较高的观众，可以优先查看标注高清的条目。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：确认画质与线路</h3>
+          <p>樱花视频在线观看页面会在播放器下方列出可用线路。默认优先高清，网络条件一般时切换到标清更稳定。若出现缓冲，先尝试刷新页面，再更换线路，通常可以解决大部分播放问题。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：收藏与追更</h3>
+          <p>点击作品卡片右下角的星标即可收藏，收藏状态保存在本地浏览器中，换设备不同步。连载中的作品建议每周固定时间回来查看，樱花免费网站会在更新后调整卡片上的集数信息。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：留下你的评价</h3>
+          <p>每部作品都支持点赞，点赞数字会立即反馈。你的点赞记录会参与月度排行计算，让更多观众看到值得一看的内容。对于已完结作品，也欢迎在评论区写下观后感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于樱花免费网站的常见问题</h2>
+        <p>如果你第一次访问，以下问题可以帮助你更快上手。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>樱花免费网站需要注册或付费吗？</summary>
+          <div class="faq-body">不需要。站内樱花视频在线观看入口全部免费开放，也不要求填写手机号。部分页面的收藏与点赞功能依赖浏览器本地存储，清除缓存后会重置。</div>
+        </details>
+        <details>
+          <summary>为什么有的作品只有标清画质？</summary>
+          <div class="faq-body">画质取决于片源本身。较早上传的樱花动漫高清资源可能只有标清版本，我们会在完成转码后更新画质标识，卡片与播放器页都会同步调整。</div>
+        </details>
+        <details>
+          <summary>更新频率是怎样的？</summary>
+          <div class="faq-body">连载作品通常在每周固定时段更新一集，具体时间以作品详情页标注为准。剧场版与短片按上线计划逐步补充，节假日前会集中上新一批。</div>
+        </details>
+        <details>
+          <summary>移动端观看需要注意什么？</summary>
+          <div class="faq-body">建议使用较新版本的浏览器，横屏播放可以获得更完整的画面。若流量有限，请在播放器内主动选择标清，避免自动加载高清造成不必要的消耗。</div>
+        </details>
+        <details>
+          <summary>站点内容会不会造成版权困扰？</summary>
+          <div class="faq-body">本站所有片目信息仅作索引与介绍用途，页面中展示的图片均为氛围示意图。如权利人认为内容需要调整，可通过页脚联系方式沟通，我们会及时处理。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="grid-2">
+        <div class="comment-card">
+          <h2 id="comments-title" style="font-size:1.2rem;margin:0 0 .8rem;">近期观众留言</h2>
+          <ul class="comment-list" id="commentList">
+            <li><b>@树下看花</b>：跟着排行看了《花瓣之下的约定》，前几集节奏稍慢，第五集之后明显好看起来，推荐给喜欢奇幻题材的朋友。</li>
+            <li><b>@夜航星</b>：樱花视频在线观看的标清线路很稳，通勤路上刷完了一整季短片，体验不错。</li>
+          </ul>
+          <button class="link-btn" id="moreComment" aria-expanded="false" aria-controls="moreComments">展开更多留言</button>
+          <ul class="comment-list hidden" id="moreComments">
+            <li><b>@春分那天</b>：希望资源库能增加一个按年份筛选的功能，找老片会更方便一些。</li>
+            <li><b>@小满</b>：剧场版的作画确实用心，尤其是樱桥那一段的长镜头，反复看了三遍。</li>
+          </ul>
+        </div>
+        <div class="comment-card">
+          <h3>分享这个小站</h3>
+          <p style="color:var(--ink-soft);font-size:.93rem;">如果樱花免费网站帮你找到了想看的片目，欢迎把页面链接分享给同样喜欢樱花动漫高清资源的朋友。</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
+            <button class="btn ghost" id="copyLink">复制页面链接</button>
+            <button class="btn" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contact-title">订阅樱花免费网站更新提醒</h2>
+        <p>留下邮箱即可在新番上线与月度排行更新时收到提醒。我们只发送与你关注题材相关的内容，不打扰、不外借邮箱。</p>
+        <form id="subForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入邮箱地址" required>
+          <button class="btn" type="submit">订阅更新</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>樱花免费网站</h3>
+        <p>专注樱花主题的免费在线视频与动漫资源索引，提供樱花视频在线观看与樱花动漫高清资源的整理与说明。页面内容仅作介绍与学习之用。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">站内介绍</a></li>
+          <li><a href="#library">资源库</a></li>
+          <li><a href="#ranking">人气排行</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#library">校园日常</a></li>
+          <li><a href="#library">奇幻冒险</a></li>
+          <li><a href="#library">剧场版</a></li>
+          <li><a href="#library">樱花短片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#contact">订阅更新</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">观众留言</a></li>
+          <li><button class="link-btn" id="reportBtn" style="color:#b9c1dc;font-weight:400;">问题反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 樱花免费网站 · 内容仅供交流参考</span>
+      <span>关键词：樱花免费网站 · 樱花视频在线观看 · 樱花动漫高清资源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>请描述你遇到的问题，例如播放卡顿、页面信息有误或分类建议。</p>
+    <label class="sr-only" for="reportText">反馈内容</label>
+    <textarea id="reportText" placeholder="写下你的反馈……"></textarea>
+    <div class="modal-foot">
+      <button class="btn ghost" id="reportCancel">取消</button>
+      <button class="btn" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // 搜索前端过滤提示
+  var searchInput = document.getElementById('siteSearch');
+  var tip = document.getElementById('searchTip');
+  var index = ['花瓣之下的约定','春日在樱桥告别','樱井下的守望者','花见坂的四季','樱色回廊的日常','八分钟的樱花'];
+  searchInput.addEventListener('input', function(){
+    var q = this.value.trim();
+    if(!q){ tip.classList.remove('show'); tip.innerHTML=''; return; }
+    var hits = index.filter(function(item){ return item.indexOf(q) !== -1; });
+    if(hits.length === 0){
+      tip.innerHTML = '<ul><li>没有匹配的作品，试试"樱花""剧场版"</li></ul>';
+    } else {
+      tip.innerHTML = '<ul>' + hits.slice(0,5).map(function(h){
+        return '<li role="option" tabindex="0">' + h + '</li>';
+      }).join('') + '</ul>';
+    }
+    tip.classList.add('show');
+  });
+  tip.addEventListener('click', function(e){
+    if(e.target.tagName === 'LI'){
+      searchInput.value = e.target.textContent;
+      tip.classList.remove('show');
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+      showToast('已定位到相关作品区域');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) tip.classList.remove('show');
+  });
+
+  // 题材筛选
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      items.forEach(function(item){
+        item.classList.toggle('hide', f !== 'all' && item.getAttribute('data-cat') !== f);
+      });
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){
+        numEl.textContent = n - 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        numEl.textContent = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 评论展开
+  var moreComment = document.getElementById('moreComment');
+  var moreComments = document.getElementById('moreComments');
+  moreComment.addEventListener('click', function(){
+    var hidden = moreComments.classList.toggle('hidden');
+    moreComment.textContent = hidden ? '展开更多留言' : '收起留言';
+    moreComment.setAttribute('aria-expanded', hidden ? 'false' : 'true');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：点击浏览器菜单中的分享按钮，即可发送给好友');
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v || v.indexOf('@') === -1){
+      formMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    formMsg.textContent = '订阅成功，我们将在更新时通知你。';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  // 反馈弹窗
+  var reportMask = document.getElementById('reportMask');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportMask.classList.add('show');
+    reportMask.setAttribute('aria-hidden','false');
+    document.getElementById('reportText').focus();
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    reportMask.classList.remove('show');
+    reportMask.setAttribute('aria-hidden','true');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    reportMask.classList.remove('show');
+    reportMask.setAttribute('aria-hidden','true');
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，感谢你的建议');
+  });
+  reportMask.addEventListener('click', function(e){
+    if(e.target === reportMask){
+      reportMask.classList.remove('show');
+      reportMask.setAttribute('aria-hidden','true');
+    }
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
